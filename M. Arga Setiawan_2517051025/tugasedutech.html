@@ -15,6 +15,7 @@
             <a href="#about">About</a>
             <a href="#pendidikan">Pendidikan</a>
             <a href="#skills">Skills</a>
+            <a href="#proyek">Proyek</a>
             <a href="#kontak">Contact</a>
         </nav>
     </header>
@@ -28,7 +29,7 @@
             <h1> I'm <span>M. Arga Setiawan</span></h1>
             <h3> An Undergraduate <span>Computer Science</span> Student</h3>
             <p>Technology Enthusiast yang sedang belajar web development dan hal-hal seru lainnya di dunia IT.</p>
-            <a href="#kontak" class="btn">Hubungi Saya</a> 
+            <a href="#kontak" class="btn">Hubungi Saya</a>
         </div>
     </section>
 
@@ -84,15 +85,69 @@
         </div>
     </section>
 
+    <!-- PROYEK -->
+    <section class="proyek" id="proyek">
+        <h2 class="section-title">Proyek</h2>
+
+        <!-- Tombol Filter Kategori -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-kategori="semua">Semua</button>
+            <button class="filter-btn" data-kategori="cpp">C++</button>
+            <button class="filter-btn" data-kategori="web">Web Dev</button>
+        </div>
+
+        <!-- Daftar Proyek (diambil dari repository GitHub: github.com/argaDkze) -->
+        <div class="proyek-list">
+            <div class="proyek-item" data-kategori="cpp">
+                <h3>AbsenKu</h3>
+                <p>Aplikasi sistem absensi sederhana yang dibangun menggunakan C++.</p>
+                <span class="tag">C++</span>
+                <a href="https://github.com/argaDkze/AbsenKu" target="_blank" class="proyek-link">Lihat di GitHub →</a>
+            </div>
+
+            <div class="proyek-item" data-kategori="web">
+                <h3>Web Portofolio</h3>
+                <p>Proyek tugas Edutech menggunakan HTML &amp; CSS.</p>
+                <span class="tag">Web Dev</span>
+                <a href="https://github.com/argaDkze/Pengumpulan-Tugas-Edutech" target="_blank" class="proyek-link">Lihat di GitHub →</a>
+            </div>
+
+        </div>
+    </section>
+
     <!-- KONTAK -->
     <section class="kontak" id="kontak">
         <h2 class="section-title">Contact</h2>
-        <p class="kontak-sub">Silakan hubungi saya melalui platform di bawah ini.</p>
+        <p class="kontak-sub">Silakan hubungi saya melalui platform di bawah ini, atau kirim pesan langsung lewat form.</p>
+
         <div class="kontak-list">
           <a href="https://www.instagram.com/argastwnn" target="_blank"><img src="https://www.svgrepo.com/show/521711/instagram.svg" alt="instagram" width="32" height="32"></a>
           <a href="https://github.com/argaDkze" target="_blank"><img src="https://www.svgrepo.com/show/512317/github-142.svg" alt="github" width="32" height="32"></a>
-          <a href="www.linkedin.com/in/m-arga-setiawan-6a3b5b322" target="_blank"><img src="https://www.svgrepo.com/show/506517/linkedin.svg" alt="linkedin" width="40" height="40"></a>
+          <a href="https://www.linkedin.com/in/m-arga-setiawan-6a3b5b322" target="_blank"><img src="https://www.svgrepo.com/show/506517/linkedin.svg" alt="linkedin" width="40" height="40"></a>
           <a href="https://discord.com/users/688551803654373415"><img src="https://www.svgrepo.com/show/521604/discord.svg" alt="discord" width="32" height="32"></a>
+        </div>
+
+        <div class="kontak-bawah">
+
+            <div class="komen-form-wrap">
+                <form id="formKontak" class="komen-form">
+                    <div class="komen-field">
+                        <label for="nama">Nama</label>
+                        <input type="text" id="nama" placeholder="Nama kamu">
+                        <p class="error-msg" id="errorNama"></p>
+                    </div>
+                    <div class="komen-field">
+                        <label for="pesan">Pesan</label>
+                        <textarea id="pesan" rows="3" placeholder="Tulis komentar kamu..."></textarea>
+                        <p class="error-msg" id="errorPesan"></p>
+                    </div>
+                    <button type="submit" class="komen-btn">Kirim Komentar</button>
+                    <p class="success-msg" id="successMsg"></p>
+                </form>
+            </div>
+
+            <div class="komen-list" id="isiPesan"></div>
+
         </div>
     </section>
 
@@ -101,5 +156,6 @@
         <p>© 2025 <span>M. Arga Setiawan</span> - Dibuat dengan HTML & CSS</p>
     </footer>
 
+    <script src="tugasedutech.js"></script>
 </body>
 </html>
